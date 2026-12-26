@@ -1,0 +1,31 @@
+# Phase 2 - Download Operating System ISO files
+
+**Date:** 26-12-2026
+**Project:** VM Playground ([VM Playground Lab Guide])
+**Environment:** Desktop PC Main Drive
+
+## Goal
+Download the required iso files for each OS that will be used in the project.
+
+## Steps
+1. Download official Ubuntu Server LTS iso file (ubuntu-26.04.1-live-server-amd64) from the offical website.
+2. Dowload Windows 11 iso file (Windows11_Client_x64_en-us_26300_9457) from the official website.
+3. Create a free account for 180 day trail of windows server 2022 and download the iso file (Windows11_Client_x64_en-us_26300_9457). 
+4. Verify the iso files.
+
+## Commands used
+```terminal
+echo "cc8a95cde20f6ced61a322420de00f10cc3c90ced545daa46cb9c1a117f1d927 *ubuntu-26.04.1-live-server-amd64.iso" | shasum -a 256 --check
+```
+
+## Evidence
+
+
+## Problems hit & fixes
+- No issues occured in this phase
+
+## Verification
+Validating sha256 hash and comparing to the offical hash to make sure they much
+
+## What I would do differently
+No changes would be made.
