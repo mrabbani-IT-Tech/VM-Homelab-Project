@@ -1,6 +1,6 @@
 # Phase 1 — Setting up QEMU/KVM with VMM
 
-**Date:** 2026-12-25
+**Date:** 25-12-2026
 **Project:** VM Playground ([VM Playground Lab Guide])
 **Environment:** Desktop PC Main Drive
 
