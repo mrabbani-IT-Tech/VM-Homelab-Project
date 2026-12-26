@@ -10,7 +10,7 @@ RAM: 32GB DDR5 5600Mhz
 
 Storage: 1TB NVME M.2 SSD Gen 4
 
-Motherboard: Asus Prime B650M
+Motherboard: Asus Prime B650 PLUS
 
 OS: CachyOS
 DE: Hyprland + Caelestia Shell / KDE Plasma (I switch between them sometimes
