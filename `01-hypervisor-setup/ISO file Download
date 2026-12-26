@@ -1,0 +1,31 @@
+# Phase 2 — Download Operating System ISO files
+
+**Date:** 25-12-2026
+**Project:** VM Playground ([VM Playground Lab Guide])
+**Environment:** Desktop PC Main Drive
+
+## Goal
+Download all of the required OS ISO files for the project.
+
+## Steps
+1. Download the latest Ubuntu Server LTS iso file.
+2. Download the Windows 11 iso file.
+3. Create a free account and download the trail Windows Server 2022 iso file.
+4. Verify the downloaded iso files.
+
+## Commands used
+```Terminal
+4. echo "cc8a95cde20f6ced61a322420de00f10cc3c90ced545daa46cb9c1a117f1d927 *ubuntu-26.04.1-live-server-amd64.iso" | shasum -a 256 --check
+```
+
+## Evidence
+
+
+## Problems hit & fixes
+- The first time completing step 6 I received two warnings (shown in evidence section) which tripped me up for a second. I did a bit of research and found that the secure guest support feature that threw up a warning is a feature of certain server focused CPUs like AMD EPYC CPUs so it was ok to ignore this warning for this project.
+- The cgroup 'devices' not available for unprivileged users occurred since modern Arch / CachyOS installs have one device controller that controls device access and only the root user can load it. That is why when running the validation command without sudo gave a warning but using the same command with sudo allowed the check to pass.
+  
+## Verification
+- Verification was done in step 6 and 7.
+## What I would do differently
+This phase was very simple and the only issue came during the verification but doing some research allowed me to realise that nothing failed.
