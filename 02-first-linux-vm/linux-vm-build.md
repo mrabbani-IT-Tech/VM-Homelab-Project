@@ -29,23 +29,24 @@ ping -c 4 192.168.122.000 # ping VM from host (limited to 4 pings)
 
 ## Evidence
 <img width="1252" height="1408" alt="Phase 3 Ubuntu Server CLI" src="https://github.com/user-attachments/assets/ba3e20cf-4563-4dd4-8d0e-3b0fcbe57500" />
-Ubuntu Server CLI
+## Ubuntu Server CLI
 <img width="806" height="127" alt="Phase 3 IP check" src="https://github.com/user-attachments/assets/706ec5f0-8b81-408c-a060-316931f149f8" />
-IP Check
+## IP Check
 <img width="509" height="96" alt="Phase 3 Application download" src="https://github.com/user-attachments/assets/b99f19d5-afbe-4a2f-b3d4-fc2d7f5794a4" />
-Application Download
+## Application Download
 <img width="420" height="246" alt="Phase 3 New User creation" src="https://github.com/user-attachments/assets/572ac15f-dd7b-4251-bd48-e3ef4184623b" />
-New User Creation
+## New User Creation
 <img width="658" height="123" alt="Phase 3 SSH check (fail)" src="https://github.com/user-attachments/assets/19cfce9e-a400-4dea-b1f4-659f834d022c" />
-SSH check (fail)
+## SSH check (fail)
 <img width="1475" height="1143" alt="Phase 3 SSH check (fix + pass)" src="https://github.com/user-attachments/assets/22dfbd10-71d4-4080-bb30-275287b0faf9" />
-SSH check (fix + pass from host terminal)
+## SSH check (fix + pass from host terminal)
 <img width="781" height="314" alt="Phase 3 Ping VM from Host" src="https://github.com/user-attachments/assets/1b2d586b-5c40-496d-b4e2-957ce156c138" />
-Ping VM from Host
+## Ping VM from Host
 <img width="544" height="508" alt="Phase 3 Snapshot Creation Wizard" src="https://github.com/user-attachments/assets/55f185dd-efaf-43d4-8f29-169335e92418" />
-Snapshot Creation Wizard
+## Snapshot Creation Wizard
 <img width="1240" height="471" alt="Phase 3 Snapshot view" src="https://github.com/user-attachments/assets/5294cf4c-f0bf-4498-aaa9-54a9a2a5ff47" />
-Snapshot Menu View
+## Snapshot Menu View
+
 ## Problems hit & fixes
 - I had an issue during the VM creation in the initial phase where the VM setup wizard did not allow me to auto detect the OS on the ubuntu iso file. I found that this was because the libos / osinfo-db database did not include the OS version I was installing (26.04.1 LTS [server]). To fix this I tried to update the database but upon updating to the latest db state it still did not auto detect. I did find out however that it was inconsequential since the OS detection only was used to suggest resource allocation which I would manually adjust anyway so I just manually chose the latest Ubuntu version in this stage of the setup.
 - I had an issue trying to get DHCP working during the Ubuntu Server installation. Both IPv4 and IPv6 DHCP failed. I attempted several troubleshooting steps to try and solve this issue but all failed. I got around this by setting a static IP address (192.168.122.200) which allowed me to carry on with this phase and complete all required tasks.
