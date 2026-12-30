@@ -46,3 +46,4 @@ This phase was very simple and the only issue came during the verification but d
 ## NOTE!!!
 I restarted the entire project after encountering issues with DHCP in later phases. The entire project and all related files, settings and software was deleted and I began the project from scratch. Any changes will be noted below.(30/12/2026)
 
+- I completed all of the same verification steps as outlined above and all passed so no changes were made in the second attempt
