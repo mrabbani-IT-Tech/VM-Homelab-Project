@@ -24,7 +24,7 @@ su - labuser # switch to new user
 systemctl status ssh # check SSH status
 ```
 ```host terminal
-ping -c 4 192.168.122.000 # ping VM from host (limited to 4 pings)
+ping -c 4 192.168.122.200 # ping VM from host (limited to 4 pings)
 ```
 
 ## Evidence
