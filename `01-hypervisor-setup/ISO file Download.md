@@ -11,11 +11,12 @@ Download all of the required OS ISO files for the project.
 1. Download the latest Ubuntu Server LTS iso file.
 2. Download the Windows 11 iso file.
 3. Create a free account and download the trail Windows Server 2022 iso file.
-4. Verify the downloaded iso files.
+4. Download virtio-win drivers (https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/)
+5. Verify the downloaded iso files.
 
 ## Commands used
 ```Terminal
-4. echo "cc8a95cde20f6ced61a322420de00f10cc3c90ced545daa46cb9c1a117f1d927 *ubuntu-26.04.1-live-server-amd64.iso" | shasum -a 256 --check
+5. echo "cc8a95cde20f6ced61a322420de00f10cc3c90ced545daa46cb9c1a117f1d927 *ubuntu-26.04.1-live-server-amd64.iso" | shasum -a 256 --check
 ```
 
 ## Evidence
@@ -30,6 +31,6 @@ Download all of the required OS ISO files for the project.
 - No issues occurred in this phase
   
 ## Verification
-- Verification was done in step 4
+- Verification was done in step 5
 ## What I would do differently
 - No changes would be made
