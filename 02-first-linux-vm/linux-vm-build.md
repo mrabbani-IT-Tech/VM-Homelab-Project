@@ -54,3 +54,5 @@ ping -c 4 192.168.122.200 # ping VM from host (limited to 4 pings)
 ## What I would do differently
 I ran into quite a lot of trouble with the DHCP failing. I spent a long time trying to get around this. If I were to change something I would have set the static IP after the first few attempts instead of attempting to fix the DHCP issue for so long. However, the troubleshooting process did provide valuable experience.
 
+## NOTE!!!
+I restarted the entire project after encountering issues with DHCP in later phases. The entire project and all related files, settings and software was deleted and I began the project from scratch. Any changes will be noted below.(30/12/2026)
