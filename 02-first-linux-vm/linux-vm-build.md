@@ -56,3 +56,18 @@ I ran into quite a lot of trouble with the DHCP failing. I spent a long time try
 
 ## NOTE!!!
 I restarted the entire project after encountering issues with DHCP in later phases. The entire project and all related files, settings and software was deleted and I began the project from scratch. Any changes will be noted below.(30/12/2026)
+
+- I discovered that UFW was blocking traffic from the ports being used by libvirt (dnsmasq) meaning DHCP & DNS was not able to connect to the VMs. I therefore had to allow traffic for virbr0 to pass ufw and then the linux01 vm was able to accept a dynamic IP from the DHCP server, solving the issue I had in the initial run.
+
+```host terminal
+sudo ufw allow in on virbr0 to any port 67 proto udp    # DHCP
+sudo ufw allow in on virbr0 to any port 53 proto udp    # DNS
+sudo ufw allow in on virbr0 to any port 53 proto tcp
+sudo ufw allow out on virbr0                            # VM traffic leaving via the bridge
+sudo ufw route allow in on virbr0                       # NAT forwarding for the VMs
+sudo systemctl restart libvirtd
+sudo virsh net-destroy default && sudo virsh net-start default
+```
+
+<img width="1232" height="506" alt="Phase 3 repeat DHCP works" src="https://github.com/user-attachments/assets/1362db3e-c449-48f1-b2a9-67d2e3e034ab" />
+DHCP working
