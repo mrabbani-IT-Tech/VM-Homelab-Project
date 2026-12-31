@@ -1,4 +1,4 @@
-# Phase 1 — Setting up QEMU/KVM with VMM
+# Phase 3 — Setting up the Linux VM 
 
 **Date:** 29-12-2026
 **Project:** VM Playground ([VM Playground Lab Guide])
